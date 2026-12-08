@@ -1,0 +1,14 @@
+{
+  "name": "PS4 Market BI",
+  "dataColors": [
+    "#003791",
+    "#0070CC",
+    "#00A2FF",
+    "#6C5CE7",
+    "#F2C811",
+    "#D9534F"
+  ],
+  "background": "#F7F9FC",
+  "foreground": "#172033",
+  "tableAccent": "#003791"
+}
